@@ -1,0 +1,48 @@
+{
+  "model": "qwen3-vl:4b-instruct",
+  "backend": "ollama",
+  "temperature": 0.8,
+  "total_tasks": 18,
+  "rollouts_per_task": 4,
+  "total_rollouts": 72,
+  "v1_pass": 30,
+  "v1_pass_rate": 0.4167,
+  "v2_pass": 22,
+  "v2_pass_rate": 0.3056,
+  "v1_only_leaked_caught_by_v2": 8,
+  "kept_sft_after_dedupe": 9,
+  "duplicates_dropped": 13,
+  "rejected_total": 63,
+  "dpo_pairs": 6,
+  "tasks_with_any_v2_pass": 8,
+  "tasks_mixed_pass_and_fail": 5,
+  "tasks_all_v2_pass": 3,
+  "tasks_all_v2_fail": 10,
+  "by_family": {
+    "split_transfer_budget": {
+      "rollouts": 24,
+      "v1_pass": 14,
+      "v2_pass": 11,
+      "kept_sft": 5
+    },
+    "scarce_priority_cancel": {
+      "rollouts": 24,
+      "v1_pass": 8,
+      "v2_pass": 4,
+      "kept_sft": 1
+    },
+    "mixed_compliance_multi": {
+      "rollouts": 24,
+      "v1_pass": 8,
+      "v2_pass": 7,
+      "kept_sft": 3
+    }
+  },
+  "reject_reason_buckets": {
+    "wrong_status": 38,
+    "duplicate_of": 13,
+    "over_budget": 9,
+    "wrong_carrier": 3
+  },
+  "replay_verified": true
+}
